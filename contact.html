@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Appointment Booking — Clarity Dental &amp; Implant | Georgetown &amp; Austin, TX</title>
+<meta name="description" content="Contact Clarity Dental &amp; Implant in Georgetown (1512 Leander Rd) and Austin (11672 Jollyville Rd), TX. Call 737-444-2626 or request a complimentary 15-minute virtual dental implant consultation.">
+<link rel="stylesheet" href="css/style.css?v=20261209logo2">
+<style>
+  .contact-layout-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .contact-layout-grid {
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+  }
+  .contact-photo-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 16px 40px rgba(26, 19, 13, 0.12);
+    border: 1px solid rgba(44, 31, 22, 0.08);
+    background: #061026;
+    margin-top: 24px;
+  }
+  .contact-photo-card img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    max-height: 380px;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+    transition: transform 0.4s ease;
+  }
+  .contact-photo-card:hover img {
+    transform: scale(1.02);
+  }
+  .contact-photo-badge {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    background: rgba(26, 19, 13, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 10px 16px;
+    border-radius: 12px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+  }
+  .contact-photo-badge span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .contact-info-pill {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--white);
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid rgba(44, 31, 22, 0.08);
+    box-shadow: 0 4px 20px rgba(26, 19, 13, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+  .contact-info-pill:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(26, 19, 13, 0.08);
+    border-color: rgba(13, 148, 136, 0.3);
+  }
+  .contact-info-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #0d9488;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    box-shadow: 0 4px 12px rgba(13, 148, 136, 0.25);
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav is-solid">
+  <div class="container">
+    <a href="index.html" class="logo" aria-label="Clarity Dental &amp; Implant"><img src="images/clarity-logo.png" alt="Clarity Dental &amp; Implant Logo" class="logo-emblem"><span>Clarity Dental &amp; Implant</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="doctor-details.html"><strong>Doctors</strong></a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+    <div class="nav-right" style="display:flex;align-items:center;gap:14px">
+      <a href="contact.html" class="btn btn--white btn--sm" style="padding:8px 18px;font-size:14px">Book Visit <span class="icon-badge" style="width:28px;height:28px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav-overlay" id="mobile-overlay"></div>
+<div class="mobile-nav-drawer" id="mobile-drawer">
+  <button class="close-btn" id="mobile-close">&times;</button>
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="services.html">Services</a>
+  <a href="services-details.html">Service Details</a>
+  <a href="doctor-details.html"><strong>Our Doctors</strong></a>
+  <a href="blog.html">Blog</a>
+  <a href="contact.html">Book Appointment</a>
+  <div style="margin-top:20px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1)">
+    <div style="font-size:13px;color:#9cb1d6;margin-bottom:6px">Georgetown &amp; Austin, TX</div>
+    <a href="tel:+17374442626" style="font-size:16px;color:#2dd4bf;font-weight:700">737-444-2626</a>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<header class="page-hero" style="padding-top:120px;padding-bottom:40px">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L13.8 9.2 21 11 13.8 12.8 12 20 10.2 12.8 3 11 10.2 9.2 12 2Z"/></svg> Clarity Dental &amp; Implant</span>
+      <h1 style="font-size:42px;margin:12px 0 16px">Book Your Visit in <span class="accent">Georgetown or Austin</span></h1>
+      <p class="lead" style="max-width:720px;margin:0 auto">Serving Austin, Georgetown, and surrounding communities &mdash; including out-of-town patients. Call <a href="tel:+17374442626" style="color:var(--accent-500);font-weight:700">737-444-2626</a> or request a Complimentary 15-Minute Virtual Dental Implant Consultation.</p>
+    </div>
+  </div>
+</header>
+
+<!-- MAIN CONTACT SECTION -->
+<section class="section section--cream" style="padding-top:40px;padding-bottom:90px">
+  <div class="container contact-layout-grid">
+    <!-- Left Column: Practice Info & Consultation Photo -->
+    <div>
+      <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:24px">
+        <!-- Georgetown Office Card -->
+        <div class="contact-info-pill">
+          <div class="contact-info-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div style="flex:1">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+              <h4 style="font-size:16px;color:var(--navy-800);margin:0">Georgetown Office</h4>
+              <span style="font-size:12px;font-weight:700;color:#0d9488">Georgetown, TX</span>
+            </div>
+            <p style="font-size:14px;color:var(--gray-600);margin:0;line-height:1.5">1512 Leander Rd, Georgetown, TX 78628</p>
+            <p style="font-size:13px;color:#0d9488;font-weight:600;margin:4px 0 0"><a href="mailto:georgetown@claritydentalandimplant.com" style="color:inherit;text-decoration:none">georgetown@claritydentalandimplant.com</a></p>
+            <div style="font-size:12.5px;color:var(--gray-500);margin-top:4px"><a href="https://maps.google.com/?q=1512+Leander+Rd,+Georgetown,+TX+78628" target="_blank" rel="noopener" style="color:#0d9488;font-weight:600;text-decoration:underline">Open in Google Maps &rarr;</a></div>
+          </div>
+        </div>
+
+        <!-- Austin Office Card -->
+        <div class="contact-info-pill">
+          <div class="contact-info-icon" style="background:var(--blue-nav)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div style="flex:1">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+              <h4 style="font-size:16px;color:var(--navy-800);margin:0">Austin Office</h4>
+              <span style="font-size:12px;font-weight:700;color:#0d9488">Austin, TX</span>
+            </div>
+            <p style="font-size:14px;color:var(--gray-600);margin:0;line-height:1.5">11672 Jollyville Rd, Austin, TX 78759</p>
+            <p style="font-size:13px;color:#0d9488;font-weight:600;margin:4px 0 0"><a href="mailto:austin@claritydentalandimplant.com" style="color:inherit;text-decoration:none">austin@claritydentalandimplant.com</a></p>
+            <div style="font-size:12.5px;color:var(--gray-500);margin-top:4px"><a href="https://maps.google.com/?q=11672+Jollyville+Rd,+Austin,+TX+78759" target="_blank" rel="noopener" style="color:#0d9488;font-weight:600;text-decoration:underline">Open in Google Maps &rarr;</a></div>
+          </div>
+        </div>
+
+        <!-- Phone & Virtual Consult Card -->
+        <div class="contact-info-pill">
+          <div class="contact-info-icon" style="background:var(--navy-800)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div style="flex:1">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+              <h4 style="font-size:16px;color:var(--navy-800);margin:0">Phone &amp; Virtual Consultations</h4>
+              <span style="font-size:11.5px;font-weight:700;background:#dcfce7;color:#15803d;padding:2px 8px;border-radius:999px">Out-of-Town Welcome</span>
+            </div>
+            <p style="font-size:17px;font-weight:800;color:var(--navy-800);margin:0"><a href="tel:+17374442626" style="color:inherit;text-decoration:none">737-444-2626</a></p>
+            <p style="font-size:13px;color:var(--gray-600);margin:6px 0 0;line-height:1.5"><strong>Complimentary 15-Min Virtual Implant Consult:</strong> Email either office, complete screening, submit a panoramic X-ray, and meet virtually with a dentist at no cost (in-person evaluation required to confirm candidacy).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Refined Consultation Photo Card with Perfect Framing & No Cut-off -->
+      <div class="contact-photo-card">
+        <img src="images/patient_consultation.jpg" alt="Compassionate doctor-patient consultation at Clarity Dental &amp; Implant">
+        <div class="contact-photo-badge">
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="color:#2dd4bf"><path d="M12 2C9 2 7 3.5 5.5 3.5 4 3.5 3 5 3 7c0 2 .8 3 1 5 .3 2.4 1 8 3 8 1.6 0 1.4-3.4 2-5.5.3-1 .7-1.5 2-1.5s1.7.5 2 1.5c.6 2.1.4 5.5 2 5.5 2 0 2.7-5.6 3-8 .2-2 1-3 1-5 0-2-1-3.5-2.5-3.5C17 3.5 15 2 12 2Z"/></svg>
+            <strong>Clarity Dental &amp; Implant</strong>
+          </span>
+          <span style="color:#cbd5e1;font-size:12px">Georgetown &amp; Austin, TX</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Priority Reservation Card -->
+    <div style="background:var(--white);border-radius:24px;padding:40px;box-shadow:0 20px 50px rgba(16, 30, 61,0.08);border:1px solid rgba(16, 30, 61,0.08)" class="booking-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:8px">
+        <span class="eyebrow" style="background:#e0f7f3;color:#0d9488;margin:0"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L13.8 9.2 21 11 13.8 12.8 12 20 10.2 12.8 3 11 10.2 9.2 12 2Z"/></svg> Online Reservation</span>
+        <span style="font-size:12px;font-weight:700;color:#0d9488;background:rgba(13, 148, 136,0.1);padding:4px 12px;border-radius:999px">🟢 Accepting New Patients</span>
+      </div>
+      <h3 style="font-size:26px;color:var(--navy-800);margin:8px 0 6px">Request an Appointment</h3>
+      <p style="font-size:14px;color:var(--gray-500);margin-bottom:24px">Choose your preferred office (Georgetown, Austin, or Complimentary 15-Min Virtual Implant Consult) and our team will follow up promptly.</p>
+      
+      <div id="booking-success-message" style="display:none;background:#f0fdfa;border:2px solid #0d9488;border-radius:18px;padding:28px;text-align:center;margin-bottom:20px"></div>
+
+      <form id="contact-appointment-form" style="display:flex;flex-direction:column;gap:16px">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+          <div>
+            <label for="book-name" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Your Full Name *</label>
+            <input type="text" id="book-name" required placeholder="e.g. Jordan Taylor" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800);transition:border-color .2s ease">
+          </div>
+          <div>
+            <label for="book-phone" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Phone Number *</label>
+            <input type="tel" id="book-phone" required placeholder="(737) 444-2626" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800);transition:border-color .2s ease">
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+          <div>
+            <label for="book-email" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Email Address</label>
+            <input type="email" id="book-email" placeholder="patient@example.com" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800);transition:border-color .2s ease">
+          </div>
+          <div>
+            <label for="book-location" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Preferred Office / Format *</label>
+            <select id="book-location" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800)">
+              <option value="georgetown">Georgetown Office (1512 Leander Rd)</option>
+              <option value="austin">Austin Office (11672 Jollyville Rd)</option>
+              <option value="virtual">Complimentary 15-Min Virtual Implant Consult</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+          <div>
+            <label for="book-service" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Desired Service</label>
+            <select id="book-service" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800)">
+              <option value="virtual-consult">Complimentary 15-Min Virtual Implant Consult</option>
+              <option value="implants">Dental Implants &amp; All-on-X Full-Mouth Restoration</option>
+              <option value="sedation">IV Sedation Dentistry (High-Risk Patients)</option>
+              <option value="cosmetic">Cosmetic Dentistry, Smile Makeovers &amp; Veneers</option>
+              <option value="restorative">Comprehensive Restorative &amp; General Dentistry</option>
+              <option value="root-canal">Root Canal Therapy &amp; Digital Dentistry</option>
+            </select>
+          </div>
+          <div>
+            <label for="book-doctor" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Preferred Doctor</label>
+            <select id="book-doctor" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800)">
+              <option value="abbasiyan">Dr. Saeid Abbasiyan, DDS (Dentist / Owner)</option>
+              <option value="virani">Dr. Alisha Virani, DDS (Dentist)</option>
+              <option value="shoa">Dr. Shoa (Dentist &mdash; Austin Location)</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="book-datetime" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Preferred Date &amp; Time Window</label>
+          <input type="datetime-local" id="book-datetime" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800)">
+        </div>
+
+        <div>
+          <label for="book-notes" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Medical Notes or Anxiety Concerns</label>
+          <textarea id="book-notes" rows="3" placeholder="Tell us about any specific dental symptoms, past dental anxiety, or questions..." style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800)"></textarea>
+        </div>
+
+        <button type="submit" id="book-submit-btn" class="btn btn--navy" style="width:100%;justify-content:center;margin-top:6px;padding:16px;font-size:15px">
+          Confirm Appointment Request <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+        </button>
+        <div style="text-align:center;font-size:12px;color:var(--gray-500);margin-top:4px">🔒 100% Confidential Patient Care &bull; Zero Spam Guarantee</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <a href="index.html" class="logo" aria-label="Clarity Dental &amp; Implant"><img src="images/clarity-logo.png" alt="Clarity Dental &amp; Implant Logo" class="logo-emblem"><span>Clarity Dental &amp; Implant</span></a>
+      <div class="footer-contact">
+        <div class="phone"><a href="tel:+17374442626" style="color:inherit;text-decoration:none">737-444-2626</a></div>
+        <div class="email"><a href="mailto:georgetown@claritydentalandimplant.com" style="color:inherit">georgetown@claritydentalandimplant.com</a> &bull; <a href="mailto:austin@claritydentalandimplant.com" style="color:inherit">austin@claritydentalandimplant.com</a></div>
+      </div>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <p>Serving Austin, Georgetown, and surrounding communities &mdash; including out-of-town patients.<br><strong>Georgetown:</strong> 1512 Leander Rd, Georgetown, TX 78628<br><strong>Austin:</strong> 11672 Jollyville Rd, Austin, TX 78759</p>
+        <a href="contact.html" class="btn btn--white btn--sm">Get Appointment <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      </div>
+      <div>
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctor-details.html"><strong>Our Doctors</strong></a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          <li><a href="cookies.html">Cookie Policy</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="instruction.html">Care Instructions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Follow us</h5>
+        <ul class="social-list">
+          <li><a href="https://instagram.com/claritydentalandimplant" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg> Instagram (@claritydentalandimplant)</a></li>
+          <li><a href="https://linktr.ee/claritydentalandimplant" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> Linktree (claritydentalandimplant)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Clarity Dental &amp; Implant. All rights reserved.</span>
+      <span>Georgetown &amp; Austin, TX&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="privacy-policy.html">Privacy Policy</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="terms.html">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js?v=20261209logo2"></script>
+<!-- FLOATING ACTION CONCIERGE -->
+<div class="floating-concierge" id="floating-concierge">
+  <a href="tel:+17374442626" class="concierge-call-btn" title="Call Clarity Dental &amp; Implant: 737-444-2626">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
+  <a href="contact.html" class="concierge-book-btn" title="Book Instant Consultation">
+    <span>Book Visit</span>
+    <span class="pulse-dot"></span>
+  </a>
+</div>
+
+</body>
+</html>
